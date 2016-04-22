@@ -1,9 +1,9 @@
 Welcome to the eGov wiki!
 
 ### Frequently Asked Questions
-* [How are representatives drafted?](HowAreRepresentativesDrafted)
-* [How are RFP initiated?](HowAreRFPInitiated)
-* [How are proposals prioritized?](HowAreProposalsPrioritized)
+* [How are representatives drafted?](How Are Representatives Drafted)
+* [How are RFP initiated?](How Are RFP Initiated)
+* [How are proposals prioritized?](How Are Proposals Prioritized)
 * [How are proposals validated?](HowAreProposalsValidated)
 * [How are proposals funded?](HowAreProposalsFunded)
 * [How are activities monitored?](HowAreActivitiesMonitored)
