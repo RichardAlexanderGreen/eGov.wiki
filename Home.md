@@ -1,7 +1,7 @@
 Welcome to the eGov wiki!
 
 ### Frequently Asked Questions
-* [How are representatives drafted?](How Are Representatives Drafted)
+* [How are representatives drafted?](How Are Representatives Drafted?)
 * [How are RFP initiated?](How Are RFP Initiated)
 * [How are proposals prioritized?](How Are Proposals Prioritized)
 * [How are proposals validated?](How Are Proposals Validated)
