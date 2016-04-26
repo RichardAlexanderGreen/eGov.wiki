@@ -3,8 +3,8 @@ Representatives are drafted at random from the population of adult tax-payers to
 
 To make corruption and coercion more difficult, draftees do not know what role or level they will be working until their term begins.
 
-### Terms are no more than two weeks.
+### Terms should be no more than a few weeks.
 Terms are kept as short as possible.
 A subgoal is to assure that as many citizens as possible have some exposure to the governance process.
 The scope of a term is limited as a practical matter. 
-Generally, only a single goal will be considered during a term.
+To assure focus: Only a single goal will be considered during a term.
