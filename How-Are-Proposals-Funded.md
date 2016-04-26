@@ -25,8 +25,16 @@ The budget is reviewed by the representatives as a kind of proposal.
 The stated-goal of the proposal is to continue existing services. 
 
 ### Future Promises
-When future promises are made, funding involves significant moral risk.
-For example, many defined-benefit pension funds are currently unable to pay the promised benefits due to inadequate funding and/or wishful thinking.
-Large funds also tend to attract skillful parasites.
+The guiding principle is that the beneficiaries have promised the benefit to themselves
+and they must fund it themselves.
+They shall not be allowed to pass the obligation onto future workers or future tax-payers.
+
+That means that pensions must be funded by a deduction.
+An financial services company should be contracted to provide the promised future annuity.
+Insurance companies sell this kind of service. 
+While this moves the problem from assuring that the employer can provide the annuity to assuring that the insurance company can,
+our society has had much more success regulating annuity companies that regulating companies where the provision of an annuity is not part of the day to day business.
+In addition, the risks can be spread over several insurance companies.
+
 
 
