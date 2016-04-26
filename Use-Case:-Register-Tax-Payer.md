@@ -7,7 +7,7 @@ The exact process by which a tax-payer is "discovered" is not required for the u
 The use case simply describes the idea that a tax-payer is "registered" and a record is made.
 
 ### Business Rules:
-* Every tax-payer has a unique ID. We will call it "unique-ID".
+* Every tax-payer has a unique ID. We will call it the "TaxPayer-ID".
 * We need to be able to contact the tax-payer, so we record a postal address. (legal domicile).
 * A tax-payer may also provide an e-mail address. This is in addition to the postal address. Documents may be sent to either one or both.
 
