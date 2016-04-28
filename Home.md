@@ -12,7 +12,7 @@ In general, potential providers may include both private and governmental organi
 
 ### Structure - The structure must be Federal, not Unitary.
 To assure that Draftee Representatives have sufficient background for making decisions at the level of government where they are serving, they must first have served at a lower level and have positive peer reviews at that level. 
-Hence multiple levels of jurisdiction and responsibility are both assumed and necessary.
+Hence multiple [levels of jurisdiction and responsibility] are both assumed and necessary.
 
 ### Frequently Asked Questions
 * [How are representatives drafted?](How-Are-Representatives-Drafted%3F)
