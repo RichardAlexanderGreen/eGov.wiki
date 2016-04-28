@@ -1,4 +1,5 @@
-The [[Corporate]] government administers business services and regulations on a planetary level.
+The [Corporate](Corporate Governance) government administers business services and regulations on a planetary level.
+(We defer consideration of [[solar governance]] for a later time.)
 Thus, business organizations have the same general rights and obligations regardless of where they are doing business. This greatly simplifies regulatory compliance.
 
 Corporate taxes pay for most of these business services and regulation.
