@@ -21,7 +21,7 @@ The main distinguishing factor between levels is not the population, but the nat
      * A neighborhood administers its own security infrastructure including neighborhood patrols, gate houses, and video surveillance.
    * A [[ward]] has eight [[neighborhood]]s.
      * A low-density population is about 1000 adults with 250 children (1250 total).   
-       (We are rounding-down to simplify arithmetic from this level up.)
+       (We are padding the minimum slightly to simplify arithmetic from this level up.)
      * Each ward administers child care, a nursery school, and elementary school (grades 1-5), and recreational facilities.
    * A [[village]] has eight [[ward]]s.
      * A low-density population is about 8,000 adults with 2,000 children (10,000 total).
