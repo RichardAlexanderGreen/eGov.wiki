@@ -29,11 +29,12 @@ The guiding principle is that the beneficiaries have promised the benefit to the
 and they must fund it themselves.
 They shall not be allowed to pass the obligation onto future workers or future tax-payers.
 
-That means that pensions must be funded by a deduction.
-An financial services company should be contracted to provide the promised future annuity.
+### Example: Pensions
+The guiding principle implies that pensions should be funded by a periodic payment (e.g. a payroll deduction).
+Typically, a financial services company would be contracted to provide the promised future annuity.
 Insurance companies sell this kind of service. 
 While this moves the problem from assuring that the employer can provide the annuity to assuring that the insurance company can,
-our society has had much more success regulating annuity companies that regulating companies where the provision of an annuity is not part of the day to day business.
+our society has had much more success regulating annuity companies than regulating companies where the provision of an annuity is not part of the day to day business.
 In addition, the risks can be spread over several insurance companies.
 
 
